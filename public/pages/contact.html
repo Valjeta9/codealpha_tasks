@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../css/styles.css" />
+    <link rel="stylesheet" href="../css/footer.css" />
+    <link rel="stylesheet" href="../css/contact.css" />
+    <title>Contact Us</title>
+  </head>
+  <body>
+    <div class="navbar">
+      <div class="header-logo">
+        <img
+          src="../images/logo1.png"
+          alt=""
+          width="160px"
+          style="margin-left: 50px"
+        />
+      </div>
+      <div class="navbar-menu">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="">Products</a></li>
+          <li><a href="aboutus.html">About Us</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+          <li><a href="biography.html">Biography</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="">Order</a></li>
+          <li><a href="log-in.html">Log in</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="contact-container">
+      <form action="test.html" method="POST" class="form1">
+        <h2>Get in Touch with Us</h2>
+        <input
+          class="form-input"
+          type="text"
+          name="emri"
+          placeholder="Name"
+          required
+        />
+        <input
+          class="form-input"
+          type="text"
+          name="mbiemri"
+          placeholder="Last Name"
+          required
+        />
+        <input
+          class="form-input"
+          type="email"
+          name="email"
+          placeholder="Email"
+          required
+        />
+        <input
+          class="form-input"
+          type="tel"
+          name="phone"
+          placeholder="Phone number"
+          required
+        />
+        <textarea
+          class="form-input"
+          name="message"
+          placeholder="Message"
+          rows="4"
+          required
+        ></textarea>
+        <button class="register-button" type="submit">Submit</button>
+      </form>
+
+      <div class="map-container">
+        <h3 style="color: #965f5c">Want to visit us? Find where we are!</h3>
+        <div id="map"></div>
+      </div>
+    </div>
+
+    <div id="contact-info" class="contact-info" style="margin-top: 40px"></div>
+
+    <script>
+      document.getElementById("map").innerHTML = `
+            <iframe 
+                width="100%" 
+                height="100%" 
+                frameborder="0" 
+                style="border:0" 
+                allowfullscreen 
+                loading="lazy" 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2995.7220999940654!2d21.16619137642326!3d41.99908407122321!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x13549ecde4c2b3a7%3A0x8eae14b426d3edc!2sPrishtina%2C%20Kosovo!5e0!3m2!1sen!2s!4v1648461222855!5m2!1sen!2s">
+            </iframe>`;
+
+      document.getElementById("contact-info").innerHTML = `
+            <h3>PureGlow Company</h3>
+            <p>Lokacioni: Prishtine/ Kosovo, 10000</p>
+            <p>Nr. Tel: 045600600 / 049700700</p>
+        `;
+    </script>
+
+    <footer>
+      <div class="footer-info">
+        <p>&copy; 2025 Skincare Brand. All rights reserved.</p>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="">Products</a></li>
+          <li><a href="aboutus.html">About Us</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+          <li><a href="biography.html">Biography</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="">Order</a></li>
+          <li><a href="log-in.html">Log in</a></li>
+        </ul>
+      </div>
+      <div class="social-links">
+        <a href="https://www.instagram.com" target="_blank"
+          ><img src="../images/instaicon.png" alt="Instagram"
+        /></a>
+        <a href="https://www.facebook.com" target="_blank"
+          ><img src="../images/fb1icon.jpg" alt="Facebook" style="width: 30px"
+        /></a>
+      </div>
+      <div class="newsletter">
+        <p>
+          Sign up for our newsletter to get the latest skincare tips and offers!
+        </p>
+        <form action="#">
+          <input type="email" placeholder="Enter your email" required />
+          <button type="submit">Subscribe</button>
+        </form>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,270 @@
+<html>
+  <head>
+    <title>Homepage</title>
+    <link rel="stylesheet" href="../css/styles.css" />
+    <link rel="stylesheet" href="../css/footer.css" />
+    <style>
+      .services {
+        text-align: center;
+        padding: 50px 20px;
+        background: #f4f4f4;
+      }
+      .services-container {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 30px;
+        margin-top: 20px;
+      }
+      .service-card {
+        background: #fff;
+        border-radius: 15px;
+        padding: 30px;
+        width: 350px;
+        box-shadow: 0 4px 6px #965f5c;
+        transition: transform 0.3s ease-in-out;
+        text-align: center;
+      }
+      .service-card:hover {
+        transform: translateY(-10px);
+      }
+      .service-card h3 {
+        margin-bottom: 15px;
+        color: #965f5c;
+        font-size: 22px;
+      }
+      .service-card p {
+        color: #965f5c;
+        font-size: 16px;
+      }
+      .service-card img {
+        width: 100%;
+        height: 250px;
+        object-fit: cover;
+        border-radius: 15px;
+        margin-bottom: 15px;
+      }
+      main .need-help {
+        display: flex;
+        justify-content: center;
+        margin-top: 180px;
+        margin-bottom: 180px;
+      }
+      main .need-help .text-help {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        width: 470px;
+        color: #965f5c;
+      }
+      .btn-contact {
+        background-color: #d76e69;
+        color: white;
+        cursor: pointer;
+        border: none;
+        padding: 10px;
+        font-size: 16px;
+        width: 150px;
+      }
+      .btn-contact:hover {
+        background-color: #ec6c65;
+      }
+      .read-more {
+        background-color: #d76e69;
+        color: white;
+        border: none;
+        padding: 8px 12px;
+        cursor: pointer;
+        margin-top: 8px;
+        border-radius: 5px;
+      }
+      .read-more:hover {
+        background-color: #965f5c;
+      }
+      .video {
+        position: relative;
+        width: 100%;
+        padding-top: 56.25%;
+        overflow: hidden;
+      }
+
+      .video iframe {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        border: none;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="navbar">
+      <div class="header-logo">
+        <img
+          src="../images/logo1.png"
+          alt=""
+          width="160px"
+          style="margin-left: 50px"
+        />
+      </div>
+      <div class="navbar-menu">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="">Products</a></li>
+          <li><a href="aboutus.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="biography.html">Biography</a></li>
+          <li><a href="services.html" class="active">Services</a></li>
+          <li><a href="">Order</a></li>
+          <li><a href="log-in.html">Log in</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <main>
+      <section class="services">
+        <h2 style="color: #965f5c">Our Services</h2>
+        <div class="services-container">
+          <div class="service-card">
+            <img src="../images/IMG_4414.jpeg" alt="Hydrating Facial" />
+            <h3>Hydrating Facial</h3>
+            <p>
+              Designed for dry and dehydrated skin, restoring moisture and glow.
+            </p>
+            <button class="read-more" onclick="readMore(this)">
+              Read More
+            </button>
+          </div>
+          <div class="service-card">
+            <img src="../images/IMG_4415.jpeg" alt="Anti-Aging Facial" />
+            <h3>Anti-Aging Facial</h3>
+            <p>
+              Reduces wrinkles and signs of aging, leaving your skin youthful
+              and firm.
+            </p>
+            <button class="read-more" onclick="readMore(this)">
+              Read More
+            </button>
+          </div>
+          <div class="service-card">
+            <img src="../images/IMG_4417.jpeg" alt="Acne Treatment" />
+            <h3>Acne Treatment</h3>
+            <p>
+              Targets acne and clogged pores for a clearer and healthier
+              complexion.
+            </p>
+            <button class="read-more" onclick="readMore(this)">
+              Read More
+            </button>
+          </div>
+        </div>
+      </section>
+      <div class="video" style="margin-top: 100px">
+        <iframe
+          width="754"
+          height="400"
+          src="https://www.youtube.com/embed/cnmSBIc3w1A?autoplay=1&mute=1&controls=0&loop=1&playlist=cnmSBIc3w1A&modestbranding=1&rel=0&showinfo=0"
+          title="YouTube video player"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen
+        >
+        </iframe>
+
+        <iframe
+          width="754"
+          height="400"
+          src="https://www.youtube.com/embed/1CmCyw-QyiI?autoplay=1&mute=1&controls=0&loop=1&playlist=1CmCyw-QyiI&modestbranding=1&rel=0&showinfo=0"
+          title="YouTube video player"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen
+        >
+        </iframe>
+      </div>
+
+      <div class="need-help">
+        <div class="image">
+          <img
+            src="../images/p6.jpeg"
+            alt=""
+            height="500px"
+            style="
+              margin-right: 40px;
+              border-radius: 10px;
+              border: 5px dotted #d76e69;
+              height: 600px;
+            "
+          />
+        </div>
+        <div class="text-help">
+          <h1>Need help with skincare advice? ✨</h1>
+          <p>
+            Taking care of your skin can feel overwhelming with so many products
+            and routines to choose from. Whether you're dealing with acne,
+            dryness, or just want a healthy glow, we're here to help! Get expert
+            tips, product recommendations, and personalized advice to achieve
+            the perfect skincare routine for your skin type.
+          </p>
+          <button class="btn-contact">
+            <a href="contact.html" style="color: white; text-decoration: none"
+              >Contact</a
+            >
+          </button>
+        </div>
+      </div>
+    </main>
+    <footer>
+      <div class="footer-info">
+        <p>&copy; 2025 Skincare Brand. All rights reserved.</p>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="">Products</a></li>
+          <li><a href="aboutus.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="biography.html">Biography</a></li>
+          <li><a href="services.html" class="active">Services</a></li>
+          <li><a href="">Order</a></li>
+          <li><a href="log-in.html">Log in</a></li>
+        </ul>
+      </div>
+      <div class="social-links">
+        <a href="https://www.instagram.com" target="_blank"
+          ><img src="../images/instaicon.png" alt="Instagram"
+        /></a>
+        <a href="https://www.facebook.com" target="_blank"
+          ><img src="../images/fb1icon.jpg" alt="Facebook" style="width: 30px"
+        /></a>
+      </div>
+      <div class="newsletter">
+        <p>
+          Sign up for our newsletter to get the latest skincare tips and offers!
+        </p>
+        <form action="#">
+          <input type="email" placeholder="Enter your email" required />
+          <button type="submit">Subscribe</button>
+        </form>
+      </div>
+    </footer>
+  </body>
+  <script>
+    function readMore(button) {
+      const card = button.parentElement;
+      const p = card.querySelector("p");
+
+      if (!p.dataset.fullText) {
+        p.dataset.fullText = p.innerHTML;
+        p.innerHTML +=
+          " This treatment includes deep hydration techniques using high-quality serums and professional skin therapy.";
+        button.innerText = "Read Less";
+      } else {
+        p.innerHTML = p.dataset.fullText;
+        delete p.dataset.fullText;
+        button.innerText = "Read More";
+      }
+    }
+  </script>
+</html>

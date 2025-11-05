@@ -1,0 +1,31 @@
+body {
+  margin: 0;
+  padding: 0;
+}
+.navbar {
+  max-width: 100%;
+  height: 80px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 40px;
+  box-shadow: 0 4px 6px #965f5c;
+}
+.navbar .navbar-menu ul {
+  list-style-type: none;
+  display: flex;
+  flex-direction: row;
+}
+.navbar .navbar-menu ul li a {
+  color: #965f5c;
+  text-decoration: none;
+  margin: 8px 15px;
+}
+.navbar-menu ul li a.active {
+  text-decoration: underline;
+}
+.navbar-menu ul li a:hover {
+  text-decoration: underline;
+  color: #6a4341;
+}

@@ -1,0 +1,72 @@
+body {
+  margin: 0;
+  padding: 0;
+}
+.navbar {
+  max-width: 100%;
+  height: 80px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 40px;
+  box-shadow: 0 4px 6px #965f5c;
+}
+.navbar .navbar-menu ul {
+  list-style-type: none;
+  display: flex;
+  flex-direction: row;
+}
+.navbar .navbar-menu ul li a {
+  color: #965f5c;
+  text-decoration: none;
+  margin: 8px 15px;
+}
+.navbar-menu ul li a.active {
+  text-decoration: underline;
+}
+.navbar-menu ul li a:hover {
+  text-decoration: underline;
+  color: #6a4341;
+}
+form {
+  padding: 50px;
+  justify-content: center;
+  width: 320px;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px #6a4341;
+  border-color: #d76e69;
+  text-align: center;
+  margin-left: 37%;
+  margin-top: 6%;
+}
+form .login-button,
+form .form-input {
+  width: 100%;
+  margin-bottom: 20px;
+  border-radius: 5px;
+  height: 35px;
+  border-color: rgb(197, 196, 196);
+}
+form .login-button {
+  background-color: #d76e69;
+  color: white;
+  cursor: pointer;
+}
+form .login-button:hover {
+  background-color: #ec6c65;
+}
+form .text {
+  color: #6a4341;
+}
+form .sign-up {
+  border: none;
+  color: #543534;
+  text-decoration: none;
+}
+form .sign-up:hover {
+  color: #6a4341;
+  font-size: 16px;
+  font-weight: 700;
+}

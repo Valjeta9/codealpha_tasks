@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Register</title>
+    <link rel="stylesheet" href="../css/register.css" />
+  </head>
+  <body>
+    <div class="navbar">
+      <div class="header-logo">
+        <img src="../images/logo1.png" alt="" width="160px" style="margin-left: 50px" />
+      </div>
+      <div class="navbar-menu">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="">Products</a></li>
+          <li><a href="aboutus.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="biography.html">Biography</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="">Order</a></li>
+          <li><a href="log-in.html">Log in</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <form id="registerForm" novalidate>
+      <h1 class="text">Register</h1>
+      <div class="registration-counter">
+  <p>Successful Registrations: <span id="registration-count">0</span></p>
+</div>
+
+
+      <input type="text" id="fullname" placeholder="Full Name" class="form-input" required />
+      <small class="error-message" id="fullname-error"></small>
+
+      <input type="text" id="username" placeholder="Username" class="form-input" required />
+      <small class="error-message" id="username-error"></small>
+
+      <input type="email" id="email" placeholder="Email" class="form-input" required />
+      <small class="error-message" id="email-error"></small>
+
+      <input type="text" id="phone" placeholder="Phone Number" class="form-input" required />
+      <small class="error-message" id="phone-error"></small>
+
+      <input type="password" id="password" placeholder="Password" class="form-input" required />
+      <small class="error-message" id="password-error"></small>
+
+      <button type="submit" class="register-button">Sign up</button>
+      <p class="text">
+        Already have an account?
+        <a href="log-in.html" class="sign-in">Log in</a>
+      </p>
+    </form>
+
+    <script src="../js/register.js"></script>
+  </body>
+</html>

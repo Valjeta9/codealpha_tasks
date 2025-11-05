@@ -1,0 +1,72 @@
+footer {
+    background-color: #f4f4f4;
+    padding: 40px 20px;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    color: #333;
+  }
+  .footer-info {
+    margin-bottom: 30px;
+  }
+  .footer-info p {
+    font-size: 14px;
+    color: #666;
+  }
+  .footer-info ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 20px 0;
+    display: flex;
+    justify-content: center;
+  }
+  .footer-info ul li {
+    margin: 0 15px;
+  }
+  .footer-info ul li a {
+    text-decoration: none;
+    color: #333;
+    font-size: 16px;
+  }
+  .footer-info ul li a:hover {
+    text-decoration: underline;
+    color: #d76e69;
+  }
+  .social-links {
+    margin-bottom: 30px;
+  }
+  .social-links img {
+    width: 50px;
+    height: 30px;
+    transition: transform 0.3s ease;
+  }
+  .social-links img.icon2 {
+    width: 30px;
+    height: 30px;
+  }
+  .newsletter p {
+    font-size: 16px;
+    color: #555;
+    margin-bottom: 20px;
+  }
+  .newsletter form {
+    display: flex;
+    justify-content: center;
+  }
+  .newsletter input {
+    padding: 10px;
+    width: 250px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    margin-right: 10px;
+  }
+  .newsletter button {
+    padding: 10px 15px;
+    background-color: #d76e69;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  .newsletter button:hover {
+    background-color: #db7e79;
+  }
